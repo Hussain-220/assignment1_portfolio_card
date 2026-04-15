@@ -1,0 +1,89 @@
+/* --- TASK 4: Flexbox Centering & Custom Font --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    margin: 0;
+    height: 100vh;
+    display: flex; /* Centers the card vertically and horizontally */
+    justify-content: center;
+    align-items: center;
+}
+
+/* --- TASK 3 & 4: Card Styling & Hover Effect --- */
+.card {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px; /* Rounded corners */
+    margin: 20px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1); /* Depth */
+    max-width: 350px;
+    overflow: hidden;
+    transition: transform 0.3s ease; /* Smooth transition for hover */
+}
+
+/* TASK 4: Card Hover Transformation */
+.card:hover {
+    transform: scale(1.02); /* Scales up slightly on hover */
+}
+
+/* Image styling */
+.card img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Padding inside the card */
+.card-content {
+    padding: 20px;
+}
+
+.card h3 {
+    margin-top: 0;
+    color: #333;
+}
+
+.card p {
+    color: #555;
+    line-height: 1.5;
+}
+
+/* Technologies List */
+.tech-stack {
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.tech-stack li {
+    background-color: #e9ecef;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    color: #333;
+}
+
+/* --- TASK 3: Button Styling --- */
+.btn {
+    display: inline-block;
+    background-color: #007bff;
+    color: #ffffff;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #0056b3; /* Hover effect for button */
+}
+
+/* --- TASK 4: Responsive Media Query --- */
+@media (max-width: 600px) {
+    .card {
+        width: 90%; /* Changes width on small screens */
+    }
+}
